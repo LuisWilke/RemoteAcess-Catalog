@@ -39,6 +39,11 @@ namespace AccessRemoteHelper
             _aplicativoRemoto.Conectar(txtClienteId.Text, txtPassword.Text, TipoAcesso.Rdp);
         }
 
+        private void btnRust_Click(object sender, EventArgs e)
+        {
+            _aplicativoRemoto.Conectar(txtClienteId.Text, txtPassword.Text, TipoAcesso.RustDesk);
+        }
+
         private void pictureBox3_Click(object sender, EventArgs e)
         {
             if (_contatos.WindowState == FormWindowState.Minimized)
@@ -96,10 +101,6 @@ namespace AccessRemoteHelper
             scanner.Show();
         }
 
-        private void btnUltra_Click(object sender, EventArgs e)
-        {
-            _aplicativoRemoto.Conectar(txtClienteId.Text, txtPassword.Text, TipoAcesso.UltraViewer);
-        }
 
         private void Main_Load(object sender, EventArgs e)
         {

@@ -63,6 +63,12 @@ namespace AccessRemoteHelper.Assets
                     if (!string.IsNullOrEmpty(password))
                         processStartInfo.Arguments += $" -p:{password.Trim()}";
                     break;
+                case TipoAcesso.RustDesk:
+                    processStartInfo.FileName = _settings.RustDesk;
+                    processStartInfo.Arguments = $"-i:{id}";
+                    if (!string.IsNullOrEmpty(password))
+                        processStartInfo.Arguments += $" -p:{password.Trim()}";
+                    break;
                 default:
                     break;
             }
@@ -85,6 +91,9 @@ namespace AccessRemoteHelper.Assets
                     break;
                 case TipoAcesso.UltraViewer:
                     executavel = _settings.UltraViewer;
+                    break;
+                case TipoAcesso.RustDesk:
+                    executavel = _settings.RustDesk;
                     break;
                 default:
                     break;
@@ -111,6 +120,9 @@ namespace AccessRemoteHelper.Assets
                             break;
                         case TipoAcesso.UltraViewer:
                             _settings.UltraViewer = dialog.FileName;
+                            break;
+                        case TipoAcesso.RustDesk:
+                            _settings.RustDesk = dialog.FileName;
                             break;
                         default:
                             break;

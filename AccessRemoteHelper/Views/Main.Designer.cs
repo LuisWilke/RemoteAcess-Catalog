@@ -47,7 +47,7 @@
             picScanner = new PictureBox();
             lblModoLeitura = new Label();
             pictureBox6 = new PictureBox();
-            btnUltra = new Button();
+            btnRust = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
@@ -254,7 +254,7 @@
             // 
             // pictureBox6
             // 
-            pictureBox6.Image = Properties.Resources.UltraViewer_Logo;
+            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
             pictureBox6.Location = new Point(75, 12);
             pictureBox6.Name = "pictureBox6";
             pictureBox6.Size = new Size(57, 51);
@@ -262,19 +262,19 @@
             pictureBox6.TabIndex = 17;
             pictureBox6.TabStop = false;
             // 
-            // btnUltra
+            // btnRust
             // 
-            btnUltra.BackColor = Color.SteelBlue;
-            btnUltra.BackgroundImageLayout = ImageLayout.Zoom;
-            btnUltra.FlatStyle = FlatStyle.Flat;
-            btnUltra.Font = new Font("Cascadia Code", 9F, FontStyle.Bold, GraphicsUnit.Point);
-            btnUltra.Location = new Point(75, 193);
-            btnUltra.Name = "btnUltra";
-            btnUltra.Size = new Size(57, 30);
-            btnUltra.TabIndex = 3;
-            btnUltra.Text = "Ultra";
-            btnUltra.UseVisualStyleBackColor = false;
-            btnUltra.Click += btnUltra_Click;
+            btnRust.BackColor = Color.SteelBlue;
+            btnRust.BackgroundImageLayout = ImageLayout.Zoom;
+            btnRust.FlatStyle = FlatStyle.Flat;
+            btnRust.Font = new Font("Cascadia Code", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            btnRust.Location = new Point(75, 193);
+            btnRust.Name = "btnRust";
+            btnRust.Size = new Size(57, 30);
+            btnRust.TabIndex = 3;
+            btnRust.Text = "Rust";
+            btnRust.UseVisualStyleBackColor = false;
+            btnRust.Click += btnRust_Click;
             // 
             // Main
             // 
@@ -282,7 +282,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(268, 234);
-            Controls.Add(btnUltra);
+            Controls.Add(btnRust);
             Controls.Add(pictureBox6);
             Controls.Add(lblModoLeitura);
             Controls.Add(picScanner);
@@ -345,6 +345,6 @@
         private PictureBox picScanner;
         private Label lblModoLeitura;
         private PictureBox pictureBox6;
-        private Button btnUltra;
+        private Button btnRust;
     }
 }

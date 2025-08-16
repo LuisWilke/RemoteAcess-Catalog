@@ -63,7 +63,12 @@ namespace AccessRemoteHelper
 
                 Close();
             }
-        }        
+        }
+
+        private void cmbTipoAcesso_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
